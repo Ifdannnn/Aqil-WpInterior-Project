@@ -24,7 +24,7 @@ const GallerySlider = ({ images }) => {
         setCurrentIndex((prevIndex) => (prevIndex - 1 + images.length) % images.length);
     };
 
-    // ===== PRELOAD IMAGE (INTI PERBAIKAN) =====
+    // ===== PRELOAD IMAGE =====
     useEffect(() => {
         if (!images || images.length === 0) return;
 
@@ -70,11 +70,11 @@ const GallerySlider = ({ images }) => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 {getVisibleImages().map((img, idx) => (
                     <motion.div
-                        key={idx}
-                        animate={{ x: 0, opacity: 1 }}
-                        transition={{ duration: 0.5, ease: "easeOut" }}
-                        className={`relative h-[280px] overflow-hidden rounded-sm shadow-xl ${idx > 0 ? "hidden md:block" : ""
-                            }`}
+                        key={`${currentIndex}-${idx}`}
+                        initial={{ opacity: 0, x: 20 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{ duration: 0.5, ease: "easeInOut" }}
+                        className={`relative h-[280px] overflow-hidden group rounded-sm shadow-xl ${idx > 0 ? 'hidden md:block' : ''}`}
                     >
                         <img
                             src={img}
@@ -247,8 +247,6 @@ const Home = () => {
                                     <img
                                         src={homeData.about.image}
                                         alt={homeData.about.alt}
-                                        loading="lazy"
-                                        decoding="async"
                                         className="w-full h-[500px] object-cover rounded-sm shadow-2xl brightness-90 group-hover:brightness-100 transition-all duration-500"
                                     />
                                 </div>
@@ -356,8 +354,6 @@ const Home = () => {
                                         <img
                                             src={project.image}
                                             alt={project.title}
-                                            loading="lazy"
-                                            decoding="async"
                                             className="w-full h-[400px] object-cover transition-transform duration-700 group-hover:scale-105"
                                         />
                                     </div>
