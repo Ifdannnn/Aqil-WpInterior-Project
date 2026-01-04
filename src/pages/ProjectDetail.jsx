@@ -31,12 +31,12 @@ const ProjectDetail = () => {
 
     /* ================= NAVIGATION COMPONENT ================= */
     const ProjectNavigation = ({ className = '' }) => (
-        <div className={`grid grid-cols-3 items-center gap-20 ${className}`}>
+        <div className={`grid grid-cols-3 items-center gap-2 md:gap-10 ${className}`}>
 
             {/* Arrow Left */}
             <Link
                 to={`/portfolio/${prevProject.id}`}
-                className=" group flex items-center gap-3 text-gray-400 hover:text-primary transition"
+                className="group flex justify-start gap-3 text-gray-400 hover:text-primary transition"
                 aria-label="Previous Project"
             >
                 <ArrowLeft size={22} className="text-dark group-hover:text-primary transition" />
@@ -59,10 +59,10 @@ const ProjectDetail = () => {
             {/* Arrow Right */}
             <Link
                 to={`/portfolio/${nextProject.id}`}
-                className="group flex items-center gap-3 text-gray-400 hover:text-primary transition"
+                className="group flex justify-end gap-3 text-gray-400 hover:text-primary transition"
                 aria-label="Next Project"
             >
-                <span className="hidden md:inline text-sm font-medium text-dark transition-colors group-hover:text-primary truncate max-w-[150px] lg:max-w-[200px]">{nextProject.title}</span>
+                <span className="hidden md:inline text-sm font-medium text-dark transition-colors group-hover:text-primary truncate max-w-[100px] lg:max-w-[150px]">{nextProject.title}</span>
                 <ArrowRight size={22} className="text-dark group-hover:text-primary transition" />
             </Link>
 
@@ -121,7 +121,7 @@ const ProjectDetail = () => {
             </section>
 
 
-            <section className="pb-24 bg-light">
+            <section className="pb-24 bg-light hidden lg:block">
                 <div className="w-full px-4 md:px-8">
                     <ScrollReveal animation="fade-up">
 

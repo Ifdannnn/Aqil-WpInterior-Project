@@ -24,7 +24,7 @@ const GallerySlider = ({ images }) => {
         setCurrentIndex((prevIndex) => (prevIndex - 1 + images.length) % images.length);
     };
 
-    // ===== PRELOAD IMAGE =====
+    // ===== PRELOAD IMAGE (INTI PERBAIKAN) =====
     useEffect(() => {
         if (!images || images.length === 0) return;
 
@@ -67,7 +67,7 @@ const GallerySlider = ({ images }) => {
             </button>
 
             {/* Images Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 overflow-hidden">
                 {getVisibleImages().map((img, idx) => (
                     <motion.div
                         key={`${currentIndex}-${idx}`}
@@ -120,7 +120,7 @@ const Home = () => {
                     {/* Background */}
                     <div className="absolute inset-0 z-0 ">
                         <SectionBackground src={homeData.hero.bgImage} opacity="opacity-100">
-                            <div className="absolute inset-0 bg-gradient-to-tr from-black/95 via-black/60 to-black/80 z-10" />
+                            <div className="absolute inset-0 bg-gradient-to-tr from-black/95 via-black/60 to-black/80 z-10 overflow-hidden" />
                         </SectionBackground>
 
                     </div>
@@ -242,7 +242,7 @@ const Home = () => {
                                 </h2>
                             </div>
                             {/* Image Side */}
-                            <div className="w-full lg:w-1/2 relative">
+                            <div className="w-full lg:w-1/2 relative overflow-hidden lg:overflow-visible">
                                 <div className="relative z-10">
                                     <img
                                         src={homeData.about.image}

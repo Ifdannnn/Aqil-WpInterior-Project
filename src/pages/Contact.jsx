@@ -32,7 +32,7 @@ const Contact = () => {
                 />
             </ScrollReveal>
 
-            <section className="py-20">
+            <section className="py-20 overflow-hidden">
                 <div className="container mx-auto px-4 md:px-8">
                     <div className="flex flex-col lg:flex-row gap-16">
                         <ScrollReveal className="w-full lg:w-1/3" animation="slide-in-left">

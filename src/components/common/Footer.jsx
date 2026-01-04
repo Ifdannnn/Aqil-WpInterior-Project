@@ -11,7 +11,7 @@ const Footer = () => {
                     {/* Brand */}
                     <div>
                         <Link to="/" className="text-2xl font-bold font-sans tracking-tighter block mb-6">
-                            <img src={siteConfig.brand.logo.src} alt={siteConfig.brand.logo.alt} />
+                            <img src={siteConfig.brand.logo.src} alt={siteConfig.brand.logo.alt} className="w-56" />
                         </Link>
                         <p className="text-gray-300 mb-6 leading-relaxed">
                             {siteConfig.footer.details}
