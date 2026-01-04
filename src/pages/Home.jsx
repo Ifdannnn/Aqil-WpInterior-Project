@@ -11,6 +11,7 @@ import { siteConfig } from '../config/site';
 import SectionBackground from '../data/BackgroundScroll.jsx';
 import { ChevronRight, ChevronLeft } from 'lucide-react';
 import { useState } from 'react';
+import { useEffect } from 'react';
 
 const GallerySlider = ({ images }) => {
     const [currentIndex, setCurrentIndex] = useState(0);
@@ -23,7 +24,23 @@ const GallerySlider = ({ images }) => {
         setCurrentIndex((prevIndex) => (prevIndex - 1 + images.length) % images.length);
     };
 
-    // Calculate visible images (3 images), looping back to start if needed
+    // ===== PRELOAD IMAGE (INTI PERBAIKAN) =====
+    useEffect(() => {
+        if (!images || images.length === 0) return;
+
+        const preloadImage = (src) => {
+            const img = new Image();
+            img.src = src;
+        };
+
+        const nextIndex = (currentIndex + 1) % images.length;
+        const prevIndex = (currentIndex - 1 + images.length) % images.length;
+
+        preloadImage(images[nextIndex]);
+        preloadImage(images[prevIndex]);
+    }, [currentIndex, images]);
+
+    // Tetap render 3 image (SAMA PERSIS)
     const getVisibleImages = () => {
         const visible = [];
         for (let i = 0; i < 3; i++) {
@@ -34,19 +51,17 @@ const GallerySlider = ({ images }) => {
 
     return (
         <div className="relative pb-12 group/slider">
-            {/* Side Navigation Arrows (Desktop & Mobile) */}
+            {/* Side Navigation */}
             <button
                 onClick={prevSlide}
-                className="absolute left-0 top-1/2 -translate-y-1/2 z-20 flex items-center justify-center text-primary opacity-0 group-hover/slider:opacity-100 transition-all duration-300 hover:scale-125 hover:text-white md:left-4"
-                aria-label="Previous Slide"
+                className="absolute left-0 top-1/2 -translate-y-1/2 z-20 text-primary opacity-0 group-hover/slider:opacity-100 transition-all duration-300 hover:scale-125 hover:text-white md:left-4"
             >
                 <ChevronLeft size={40} strokeWidth={1.5} />
             </button>
 
             <button
                 onClick={nextSlide}
-                className="absolute right-0 top-1/2 -translate-y-1/2 z-20 flex items-center justify-center text-primary opacity-0 group-hover/slider:opacity-100 transition-all duration-300 hover:scale-125 hover:text-white md:right-4"
-                aria-label="Next Slide"
+                className="absolute right-0 top-1/2 -translate-y-1/2 z-20 text-primary opacity-0 group-hover/slider:opacity-100 transition-all duration-300 hover:scale-125 hover:text-white md:right-4"
             >
                 <ChevronRight size={40} strokeWidth={1.5} />
             </button>
@@ -55,16 +70,17 @@ const GallerySlider = ({ images }) => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 {getVisibleImages().map((img, idx) => (
                     <motion.div
-                        key={`${currentIndex}-${idx}`}
-                        initial={{ opacity: 0, x: 20 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        exit={{ opacity: 0, x: -20 }}
-                        transition={{ duration: 0.5, ease: "easeInOut" }}
-                        className={`relative h-[280px] overflow-hidden group rounded-sm shadow-xl ${idx > 0 ? 'hidden md:block' : ''}`}
+                        key={idx}
+                        animate={{ x: 0, opacity: 1 }}
+                        transition={{ duration: 0.5, ease: "easeOut" }}
+                        className={`relative h-[280px] overflow-hidden rounded-sm shadow-xl ${idx > 0 ? "hidden md:block" : ""
+                            }`}
                     >
                         <img
                             src={img}
                             alt={`Gallery ${currentIndex + idx}`}
+                            loading="lazy"
+                            decoding="async"
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         />
                         <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300" />
@@ -72,7 +88,7 @@ const GallerySlider = ({ images }) => {
                 ))}
             </div>
 
-            {/* Navigation Dots (Testimonials Style) */}
+            {/* Dots Navigation */}
             <div className="flex justify-center gap-3 mt-10 absolute bottom-0 left-1/2 -translate-x-1/2">
                 {images.map((_, index) => (
                     <button
@@ -82,7 +98,6 @@ const GallerySlider = ({ images }) => {
                             ? "bg-primary scale-125"
                             : "bg-dark/20 hover:bg-dark/40"
                             }`}
-                        aria-label={`Go to slide ${index + 1}`}
                     />
                 ))}
             </div>
@@ -232,6 +247,8 @@ const Home = () => {
                                     <img
                                         src={homeData.about.image}
                                         alt={homeData.about.alt}
+                                        loading="lazy"
+                                        decoding="async"
                                         className="w-full h-[500px] object-cover rounded-sm shadow-2xl brightness-90 group-hover:brightness-100 transition-all duration-500"
                                     />
                                 </div>
@@ -339,6 +356,8 @@ const Home = () => {
                                         <img
                                             src={project.image}
                                             alt={project.title}
+                                            loading="lazy"
+                                            decoding="async"
                                             className="w-full h-[400px] object-cover transition-transform duration-700 group-hover:scale-105"
                                         />
                                     </div>

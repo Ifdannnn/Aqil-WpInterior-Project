@@ -84,7 +84,7 @@ const Services = () => {
                                         <div className="w-full md:max-w-[420px] aspect-[4/5] overflow-hidden rounded-lg shadow-md border border-gray-100">
                                             <img
                                                 src={service.image}
-                                                alt={`${service.title} service by Jexa Studio`}
+                                                alt={`${service.title} service by Aqil Interior`}
                                                 loading="lazy"
                                                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                                             />

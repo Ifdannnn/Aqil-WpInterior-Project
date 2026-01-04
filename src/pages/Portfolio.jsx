@@ -55,7 +55,8 @@ const Portfolio = () => {
                             <ScrollReveal key={project.id} animation="fade-up" delay={0.1}>
                                 <Link to={`/portfolio/${project.id}`} className="group relative overflow-hidden shadow-lg cursor-pointer block">
                                     <div className="aspect-[4/5] overflow-hidden bg-gray-200">
-                                        <img src={project.image} alt={project.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                                        <img src={project.image} alt={project.title} loading="lazy"
+                                            decoding="async" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                                     </div>
                                     <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center text-center p-6 bg-opacity-90">
                                         <span className="text-primary text-xs font-bold tracking-widest uppercase mb-2">{project.category}</span>
