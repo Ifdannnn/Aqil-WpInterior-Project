@@ -1,4 +1,4 @@
-import { Wallet, UserCheck, Truck, FileCheck, Clock, Wrench } from 'lucide-react';
+import { Wallet, UserCheck, Paintbrush, FileCheck, Clock, Wrench } from 'lucide-react';
 
 export const aboutData = {
     whyChooseUs: {
@@ -16,9 +16,9 @@ export const aboutData = {
                 description: "Kami memiliki konsultan, desainer dan tim produksi yang berpengalaman di bidangnya."
             },
             {
-                icon: Truck,
-                title: "Gratis ongkir",
-                description: "Gratis biaya pengiriman dan instalasi untuk wilayah Jabodetabek dan sekitarnya."
+                icon: Paintbrush,
+                title: "Free Design",
+                description: "Free design untuk satu pesanan full interior."
             },
             {
                 icon: FileCheck,

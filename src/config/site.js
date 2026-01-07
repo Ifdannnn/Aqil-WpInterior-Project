@@ -19,7 +19,7 @@ export const siteConfig = {
     },
     contact: {
         address: "Taman Roya, Jeneponto Regency, South Sulawesi, Indonesia (lokasi outlet: samping taman lurah raman roya)",
-        email: "aqilwpinterior@gmail.com",
+        email: "rahayu.spd@icloud.com",
         phone: "+62 852 4078 8381",
         phoneDisplay: "+62 852 4078 8381",
     },

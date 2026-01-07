@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Linkedin, Twitter, MapPin, Mail, Phone } from 'lucide-react';
+import { Facebook, Instagram, Twitter, MapPin, Mail, Phone } from 'lucide-react';
+import { FaWhatsapp } from "react-icons/fa";
 
 import { siteConfig } from '../../config/site';
 
@@ -17,14 +18,14 @@ const Footer = () => {
                             {siteConfig.footer.details}
                         </p>
                         <div className="flex space-x-4">
-                            <a href={siteConfig.socials.instagram} className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors">
+                            <a href={siteConfig.socials.instagram} className="w-10 h-10 rounded-full bg-transparent flex items-center justify-center hover:bg-transparent hover:text-primary transition-colors">
                                 <Instagram size={20} />
                             </a>
-                            <a href={siteConfig.socials.facebook} className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors">
+                            <a href={siteConfig.socials.facebook} className="w-10 h-10 rounded-full bg-transparent flex items-center justify-center hover:bg-transparent hover:text-primary transition-colors">
                                 <Facebook size={20} />
                             </a>
-                            <a href={siteConfig.socials.linkedin} className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors">
-                                <Linkedin size={20} />
+                            <a href={siteConfig.socials.Whatsapp} className="w-10 h-10 rounded-full bg-transparent flex items-center justify-center hover:bg-transparent hover:text-primary transition-colors">
+                                <FaWhatsapp size={20} />
                             </a>
                         </div>
                     </div>

@@ -15,7 +15,8 @@ export const projects = [
             "/images/aqil-assets-final/Design-Bedroom-4-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-Bedroom-2-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-bedroom-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-bedroom-3-Aqil-Interior.webp"
+            "/images/aqil-assets-final/Design-bedroom-3-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bedroom-Wardrobe-Aqil-Interior.webp"
         ]
     },
     {
@@ -34,7 +35,9 @@ export const projects = [
             "/images/aqil-assets-final/Design-Kitchen-Set-Modern-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-Kitchen-Set-Mewah-Aqil-Interior.webp",
             "/images/aqil-assets-final/Kitchen-Set-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Kitchen-Set-Aqil-3-Interior.webp"
+            "/images/aqil-assets-final/Kitchen-Set-Aqil-3-Interior.webp",
+            "/images/aqil-assets-final/Kitchen-Set-5-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Kitchen-Set-4-Aqil-Interior.webp"
         ]
     },
     {
@@ -73,8 +76,8 @@ export const projects = [
         ]
     },
     {
-        id: "Ceiling & Plavon Design",
-        title: "Ceiling & Plavon Design",
+        id: "Ceiling, Plavon Gypsum & Plavon PVC",
+        title: "Ceiling, Plavon Gypsum & Plavon PVC",
         category: "Hunian Pribadi",
         image: "/images/aqil-assets-final/Design-Plavon-Mewah-Aqil-Interior.webp",
         location: "Jakarta, Indonesia",
@@ -88,7 +91,11 @@ export const projects = [
             "/images/aqil-assets-final/Design-Plavon-Premium-Aqil-Interior.webp",
             "/images/aqil-assets-final/Bevel+Bedroom-6-Aqil-Interior.webp",
             "/images/aqil-assets-final/Bevel+Bedroom-4-Aqil-Interior.webp",
-
+            "/images/aqil-assets-final/Plavon-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Plavon-2-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Plavon-3-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Plavon-4-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Plavon-5-Aqil-Interior.webp",
         ]
     },
     {
@@ -100,12 +107,15 @@ export const projects = [
         year: "2024",
         client: "Azure Resorts",
         size: "200 sqm",
-        description: "Aqil WpInterior menghadirkan transformasi ruang eksklusif melalui perpaduan marmer premium dan panel kayu vertikal. Desain ini diaplikasikan pada backdrop kantor hingga backsplash dapur untuk menciptakan tekstur ruang yang mewah dan kaya.",
+        description: "Aqil WpInterior menghadirkan transformasi ruang eksklusif melalui perpaduan marbel premium dan panel kayu vertikal. Desain ini diaplikasikan pada backdrop kantor, dinding ruangan keluarga, backdrop kamar hingga backsplash dapur untuk menciptakan tekstur ruang yang mewah dan kaya.",
         scope: "Custome Furniture, Interior Styling",
         gallery: [
             "/images/aqil-assets-final/Marbel-Custom-2-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-Marbel-Premium-Aqil-Interior.webp",
             "/images/aqil-assets-final/Marbel-Custom-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Moulding-dinding-2.webp",
+            "/images/aqil-assets-final/Moulding-dinding.webp",
+            "/images/aqil-assets-final/Moulding dinding.webp",
         ]
     },
     {
@@ -125,6 +135,7 @@ export const projects = [
             "/images/aqil-assets-final/Bevel+Bedroom-4-Aqil-Interior.webp",
             "/images/aqil-assets-final/Bevel+Bedroom-3-Aqil-Interior.jpg",
             "/images/aqil-assets-final/Bevel+Bedroom-2-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bevel-2-Aqil-Interior.webp",
         ]
     },
     {
@@ -136,21 +147,23 @@ export const projects = [
         year: "2024",
         client: "Azure Resorts",
         size: "200 sqm",
-        description: "Proyek ini mengusung konsep Classic-Modern Elegance yang dirancang untuk menciptakan ruang keluarga dengan atmosfer prestisius dan hangat. Fokus utama transformasi ini terletak pada detail dinding menggunakan teknik moulding (wainscoting) berwarna putih bersih yang dipadukan dengan aplikasi kaca bevel berpola berlian (diamond pattern). Penggunaan furnitur bernuansa netral, lantai marmer, serta pencahayaan dari lampu kristal dan indirect LED memberikan kesan hunian yang sangat berkelas dan rapi.",
+        description: "Penggunaan kaca bevel dekoratif memberikan efek refleksi yang memperkuat pencahayaan ruangan sekaligus menambah dimensi visual. Elemen ini berpadu harmonis dengan backdrop TV custom, yang dirancang sebagai focal point ruang, menggabungkan material panel dekoratif, finishing modern, dan pencahayaan tersembunyi (hidden lighting) untuk menciptakan tampilan yang rapi dan eksklusif.",
         scope: "Custome Furniture, Interior Styling",
         gallery: [
             "/images/aqil-assets-final/Backdrop-TV-Aqil-Interior.webp",
             "/images/aqil-assets-final/Living-Room-Aqil-Interior.webp",
             "/images/aqil-assets-final/Living-room-2-Aqil-Interior.webp",
             "/images/aqil-assets-final/Living-Room-3-Aqil-Interior.webp",
-
+            "/images/aqil-assets-final/Backdrop-TV-3-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Backdrop-TV-4-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Backdrop-TV-5-Aqil-Interior.webp",
         ]
     },
 
     {
         id: "Partisi kaca & pembatas ruang",
         title: "Partisi kaca & pembatas ruang",
-        category: "Hunian Pribadi",
+        category: "Komersial",
         image: "/images/aqil-assets-final/Partision-glass-2.webp",
         location: "Bali, Indonesia",
         year: "2024",

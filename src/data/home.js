@@ -22,8 +22,8 @@ export const homeData = {
         ],
         gallery: [
             "/images/aqil-assets-final/Bevel+Bedroom-3-Aqil-Interior.jpg",
-            "/images/aqil-assets-final/Bevel+Bedroom-4-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Bevel+Bedroom-5-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bedroom-Wardrobe-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Plavon-4-Aqil-Interior.webp",
             "/images/aqil-assets-final/Kitchen-Set-Project-Aqil-Interior.webp",
             "/images/aqil-assets-final/Bedroom-Aqil-2-Interior.webp",
             "/images/aqil-assets-final/Lobby-Aqil-2-Interior.webp"
