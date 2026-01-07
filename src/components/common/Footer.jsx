@@ -54,22 +54,41 @@ const Footer = () => {
                     </div>
 
                     {/* Contact */}
-                    <div>
+                    {/* Contact & Map */}
+                    <div className="lg:col-span-1"> {/* Pastikan kolom ini tetap atau gunakan col-span-2 jika ingin map lebih lebar */}
                         <h3 className="text-lg font-semibold mb-6">Kontak Kami</h3>
-                        <ul className="space-y-4">
+                        <ul className="space-y-4 mb-6">
                             <li className="flex items-start">
                                 <MapPin size={20} className="mr-3 text-primary shrink-0 mt-1" />
                                 <span className="text-gray-300">{siteConfig.contact.address}</span>
                             </li>
                             <li className="flex items-center">
                                 <Mail size={20} className="mr-3 text-primary shrink-0" />
-                                <a href={`mailto:${siteConfig.contact.email}`} className="text-gray-300 hover:text-primary">{siteConfig.contact.email}</a>
+                                <a href={`mailto:${siteConfig.contact.email}`} className="text-gray-300 hover:text-primary transition-colors">
+                                    {siteConfig.contact.email}
+                                </a>
                             </li>
                             <li className="flex items-center">
                                 <Phone size={20} className="mr-3 text-primary shrink-0" />
-                                <a href={`tel:${siteConfig.contact.phone}`} className="text-gray-300 hover:text-primary">{siteConfig.contact.phoneDisplay}</a>
+                                <a href={`tel:${siteConfig.contact.phone}`} className="text-gray-300 hover:text-primary transition-colors">
+                                    {siteConfig.contact.phoneDisplay}
+                                </a>
                             </li>
                         </ul>
+
+                        {/* Google Maps Embed Mini */}
+                        <div className="w-64 h-48 rounded-lg overflow-hidden grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-500 border border-white/10">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3970.5925439291027!2d119.66257857498572!3d-5.627008394354091!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNcKwMzcnMzcuMiJTIDExOcKwMzknNTQuNiJF!5e0!3m2!1sen!2sid!4v1767793300216!5m2!1sen!2sid"
+                                width="100%"
+                                height="100%"
+                                style={{ border: 0 }}
+                                allowFullScreen=""
+                                loading="lazy"
+                                referrerPolicy="no-referrer-when-downgrade"
+                                title="Lokasi Kami"
+                            ></iframe>
+                        </div>
                     </div>
                 </div>
 
@@ -82,3 +101,4 @@ const Footer = () => {
 };
 
 export default Footer;
+

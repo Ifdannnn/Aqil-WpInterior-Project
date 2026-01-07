@@ -1,4 +1,4 @@
-import { PenTool, Armchair, Home, Building2 } from 'lucide-react';
+import { PenTool, Armchair, Home, LampCeiling } from 'lucide-react';
 
 export const homeData = {
     hero: {
@@ -9,7 +9,7 @@ export const homeData = {
         description: "Kami percaya setiap ruang memiliki cerita dan kami membantu mewujudkannya.",
         bgImage: "/images/aqil-assets-final/Design-Ruang-Tamu-Premium-Aqil-Interior.webp",
         cta: [
-            { text: "Konsultasi Gratis", link: "/contact", variant: "primary" },
+            { text: "Konsultasi Gratis", link: "https://wa.me/6285240788381", variant: "primary" },
             { text: "Lihat Portfolio", link: "/portfolio", variant: "outlineWhite" }
         ]
     },
@@ -21,12 +21,12 @@ export const homeData = {
             { value: "10+", label: "Tahun Pengalaman" },
         ],
         gallery: [
-            "/images/aqil-assets-final/Design-Bedroom-Premium-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-Bedroom-Mewah-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-Kitchen-Set-Premium-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-Lobby-Premium-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-Ruang-Keluarga-Aqil-Interior.webp",
-            "/images/aqil-assets-final/office-glass.jpg"
+            "/images/aqil-assets-final/Bevel+Bedroom-3-Aqil-Interior.jpg",
+            "/images/aqil-assets-final/Bevel+Bedroom-4-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bevel+Bedroom-5-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Kitchen-Set-Project-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bedroom-Aqil-2-Interior.webp",
+            "/images/aqil-assets-final/Lobby-Aqil-2-Interior.webp"
         ]
     },
     about: {
@@ -56,23 +56,23 @@ export const homeData = {
         items: [
             {
                 icon: PenTool,
-                title: "Design Interior",
-                desc: "Perencanaan dan desain interior untuk hunian dan ruang komersial, meliputi tata ruang, material, pencahayaan, dan suasana ruang.",
+                title: "Desain Interior",
+                desc: "Layanan desain interior menyeluruh mulai dari pengembangan konsep, perencanaan ruang, pemilihan material, hingga tahap realisasi.",
             },
             {
                 icon: Armchair,
                 title: "Custome Furniture",
-                desc: "Furnitur custom yang dirancang dan dibuat khusus agar selaras dengan karakter ruang dan kebutuhan fungsional Anda.",
+                desc: "Kami menyediakan layanan pembuatan furnitur dan detail interior custom untuk meningkatkan fungsi sekaligus karakter visual ruangan.",
             },
             {
                 icon: Home,
-                title: "Renovasi Interior",
-                desc: "Renovasi Total atau Renovasi Sebagian untuk memperbaiki dan memperindah ruang Anda.",
+                title: "Kaca & Partisi Interior",
+                desc: "Kami menyediakan solusi kaca dan partisi interior untuk menciptakan pembagian ruang yang modern, elegan, dan fungsional.",
             },
             {
-                icon: Building2,
-                title: "Proyek Komersial",
-                desc: "Solusi interior untuk kantor, retail, dan hospitality yang memperkuat identitas brand dan pengalaman pengguna.",
+                icon: LampCeiling,
+                title: "Ceiling & Flooring Solution",
+                desc: "Kami menyediakan solusi plafon dan flooring dengan material berkualitas dan hasil yang rapi.",
             },
         ]
     },

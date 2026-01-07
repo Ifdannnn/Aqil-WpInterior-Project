@@ -1,7 +1,9 @@
 import Button from '../common/Button';
-import { Instagram, Facebook, Twitter } from 'lucide-react';
+import { Instagram, Facebook, } from 'lucide-react';
 import SectionBackground from '../../data/BackgroundScroll.jsx';
 import { homeData } from '../../data/home.js';
+import { siteConfig } from '../../config/site.js';
+import { FaWhatsapp } from 'react-icons/fa';
 
 const CTASection = () => {
     return (
@@ -17,7 +19,7 @@ const CTASection = () => {
                         Konsultasikan Ruang Impian Anda <span className="text-primary">Sekarang!</span>
                     </h2>
                     <p className="text-lg text-light/80 mb-10 max-w-xl font-sans leading-relaxed">
-                        Kami dengan senang hati akan membantu anda untuk memberikan informasi mengenai projek kami.
+                        Dapatkan free desain interior segera, cukup dengan memesan pengerjaan 1 ruangan full interior bersama tim Aqil WpInterior.
                     </p>
 
                 </div>
@@ -25,27 +27,24 @@ const CTASection = () => {
 
                     {/* 1. Tambahan Ikon Sosial Media di Sini */}
                     <div className="flex gap-6 text-light/60 z-20">
-                        <a href="#" className="text-light hover:text-primary transition-all transform hover:scale-110">
+                        <a href={siteConfig.socials.instagram} className="text-light hover:text-primary transition-all transform hover:scale-110">
                             <Instagram size={24} className="text-lg" />
                         </a>
-                        <a href="#" className="text-light hover:text-primary transition-all transform hover:scale-110">
+                        <a href={siteConfig.socials.facebook} className="text-light hover:text-primary transition-all transform hover:scale-110">
                             <Facebook size={24} className="text-lg" />
                         </a>
-                        <a href="#" className="text-light hover:text-primary transition-all transform hover:scale-110">
-                            <Twitter size={24} className="text-lg" />
+                        <a href={siteConfig.socials.Whatsapp} className="text-light hover:text-primary transition-all transform hover:scale-110">
+                            <FaWhatsapp size={24} className="text-lg" />
                         </a>
                     </div>
 
                     {/* 2. Container Button (Tetap Seperti Kode Anda) */}
                     <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-fit z-20">
-                        <Button to="/contact" variant="primary" className="px-8 py-4 shadow-lg w-full sm:w-fit whitespace-nowrap">
-                            Hubungi Kami
-                        </Button>
                         <a
-                            href="#"
-                            className="inline-flex items-center justify-center px-8 py-4 bg-white text-dark border border-gray-200 hover:border-dark transition-all hover:text-light hover:bg-dark text-sm font-medium uppercase tracking-wider w-full sm:w-fit whitespace-nowrap shadow-sm"
+                            href={siteConfig.socials.Whatsapp}
+                            className="inline-flex items-center justify-center px-8 py-4 bg-primary text-light hover:border-secondary transition-all hover:text-light hover:bg-secondary text-sm font-medium uppercase tracking-wider w-full sm:w-fit whitespace-nowrap shadow-sm"
                         >
-                            Konsultasi Via WhatsApp
+                            Konsultasi Gratis
                         </a>
                     </div>
                 </div>

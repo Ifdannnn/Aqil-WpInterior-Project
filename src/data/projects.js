@@ -1,6 +1,6 @@
 export const projects = [
     {
-        id: 1,
+        id: "Interior Bedroom & Wardrobe",
         title: "Interior Bedroom & Wardrobe",
         category: "Hunian Pribadi",
         image: "/images/aqil-assets-final/Design-Bedroom-4-Aqil-Interior.webp",
@@ -10,8 +10,6 @@ export const projects = [
         size: "850 sqm",
         description: "Proyek ini merupakan perpaduan antara gaya modern minimalis dengan nuansa warm earthy yang dirancang khusus untuk menciptakan suasana kamar tidur yang menenangkan namun tetap mewah. Dominasi warna beige, material kayu bertekstur, serta penggunaan marmer pada lantai memberikan kesan ruang yang bersih dan lapang. Fokus utama proyek ini mencakup area tempat tidur dengan feature wall yang dinamis, area multimedia, serta custom wardrobe dengan sistem pencahayaan terintegrasi.",
         scope: "Interior Design, Bedroom + Wardrobe Design.",
-        challenge: "Tantangan terbesar dalam proyek ini adalah mengintegrasikan banyak fungsi—mulai dari tempat istirahat, area hiburan (TV), meja rias, hingga penyimpanan pakaian—ke dalam satu ruangan tanpa membuatnya terlihat penuh atau berantakan. Selain itu, kami perlu memastikan pencahayaan di area wardrobe dan meja rias cukup optimal tanpa mengganggu kenyamanan tidur klien.",
-        solution: "Untuk mengatasi hal tersebut, kami menerapkan pendekatan desain terintegrasi dengan menciptakan sistem furnitur kustom yang menyatu secara seamless dari dinding hingga plafon. Penggunaan pintu kaca transparan pada wardrobe dengan bingkai hitam minimalis menjadi kunci agar lemari besar tidak mendominasi ruang, melainkan memberikan efek kedalaman yang elegan. Kami juga menambahkan elemen tekstur berupa wood slats vertikal untuk memberikan dimensi pada dinding dan menyembunyikan jalur kabel secara rapi. Pencahayaan diatur melalui sistem berlapis, menggabungkan lampu gantung ring futuristik dengan hidden LED strip pada area headboard dan lemari, sehingga menghasilkan suasana yang dapat disesuaikan antara kebutuhan fungsional dan relaksasi. Meja rias dan kredensa TV dirancang dalam satu garis linier untuk memaksimalkan sirkulasi udara dan ruang gerak bagi penghuninya.",
         gallery: [
             "/images/aqil-assets-final/Design-Bedroom-5-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-Bedroom-4-Aqil-Interior.webp",
@@ -21,29 +19,27 @@ export const projects = [
         ]
     },
     {
-        id: 2,
-        title: "Modern Kitchen Set",
+        id: "Kitchen Set",
+        title: "Kitchen Set",
         category: "Hunian Pribadi",
-        image: "/images/aqil-assets-final/Design-Kitchen-Set-Simple-Aqil-Interior.webp",
+        image: "/images/aqil-assets-final/Kitchen-Set-Project-Aqil-Interior.webp",
         location: "Bali, Indonesia",
         year: "2023",
         client: "Private Residence",
         size: "45 sqm",
         description: "Kitchen set yang dirancang sebagai ruang fungsional sekaligus estetis untuk menunjang aktivitas harian. Desain mengutamakan efisiensi tata letak, kenyamanan penggunaan, serta pemilihan material yang tahan lama dan mudah dirawat. Setiap detail dirancang agar dapur tetap rapi, bersih secara visual, dan selaras dengan keseluruhan interior hunian.",
-        challenge: "Ruang dapur memiliki keterbatasan ukuran dan kebutuhan penyimpanan yang tinggi, sementara klien menginginkan tampilan modern tanpa terlihat penuh.",
-        solution: "Kami merancang kitchen set custom dengan perhitungan ergonomi dan alur kerja yang optimal. Kabinet dibuat presisi mengikuti dimensi ruang, dikombinasikan dengan material berkualitas serta pencahayaan yang mendukung kenyamanan aktivitas memasak.",
         gallery: [
-            "/images/aqil-assets-final/Kitchen-Set-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Kitchen-Set-Aqil-2-Interior.webp",
-            "/images/aqil-assets-final/Kitchen-Set-Aqil-3-Interior.webp",
+            "/images/aqil-assets-final/Kitchen-Set-Project-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Kitchen-Set-Project-2-Aqil-Interior.jpg",
             "/images/aqil-assets-final/Design-Kitchen-Set-Modern-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-Kitchen-Set-Mewah-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-Kitchen-Set-Premium-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Kitchen-Set-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Kitchen-Set-Aqil-3-Interior.webp"
         ]
     },
     {
-        id: 3,
-        title: "Desain Lobby & Area Resepsionis Premium",
+        id: "Desain Lobby & Area Resepsionis",
+        title: "Desain Lobby & Area Resepsionis",
         category: "Komersial",
         image: "/images/aqil-assets-final/Design-Lobby-Dental-Care-Aqil-Interior.webp",
         location: "Surabaya, Indonesia",
@@ -52,37 +48,33 @@ export const projects = [
         size: "300 sqm",
         description: "Area lobby dan resepsionis adalah wajah dari sebuah bisnis. Dalam rangkaian proyek ini, Aqil WpInterior menghadirkan konsep desain yang beragam—mulai dari Modern Corporate, Medical Cleanliness, hingga Luxury Hospitality. Kami fokus pada penciptaan ruang tunggu yang tidak hanya estetik, tetapi juga memancarkan identitas branding yang kuat melalui penggunaan material premium seperti marmer, panel kayu vertikal (wood slats), serta sistem pencahayaan dekoratif yang artistik.",
         scope: "Desain Interior, Custome Furniture, Proyek Komersial",
-        challenge: "Tantangan utama dalam mendesain area lobby adalah menyelaraskan alur sirkulasi yang tinggi dengan kenyamanan pengunjung. Kami harus memastikan meja resepsionis menjadi titik fokus (center of interest) yang mudah ditemukan, namun tetap memberikan privasi dan area duduk yang tenang bagi tamu. Selain itu, mengintegrasikan logo dan identitas perusahaan secara elegan ke dalam elemen arsitektur tanpa terlihat berlebihan merupakan aspek krusial yang menuntut ketelitian tinggi.",
-        solution: "Kami mengatasi tantangan tersebut dengan menerapkan desain meja resepsionis kustom yang ergonomis dan berkarakter, seperti penggunaan siluet melengkung (curved design) dengan pencahayaan indirect LED untuk memberikan kesan modern yang ramah. Penggunaan panel dinding kayu vertikal atau marmer bookmatch diaplikasikan sebagai latar belakang logo untuk menciptakan kontras visual yang menonjol namun tetap profesional. Untuk kenyamanan pengunjung, kami menempatkan furnitur area tunggu yang ramping dengan pemilihan material kain atau kulit yang tahan lama namun tetap lembut. Pencahayaan diatur secara berlapis menggunakan lampu gantung kustom dan lampu tanam (recessed lighting) guna menciptakan suasana yang hangat, cerah, dan menyambut setiap tamu yang datang. Setiap elemen dekoratif, mulai dari pemilihan warna hingga tekstur dinding, dipilih dengan cermat untuk memastikan ruang ini mampu menceritakan nilai profesionalisme perusahaan sejak detik pertama pengunjung melangkah masuk.",
         gallery: [
             "/images/aqil-assets-final/Design-Lobby-Hotel-Premium-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-Lobby-Premium-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-Lobby-Dental-Care-Aqil-Interior.webp"
+            "/images/aqil-assets-final/Design-Lobby-Dental-Care-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Lobby-Aqil-2-Interior.webp",
+            "/images/aqil-assets-final/Lobby-Aqil-Interior.jpg"
         ]
     },
     {
-        id: 4,
+        id: "Transformasi Tangga & Railing Artistik",
         title: "Transformasi Tangga & Railing Artistik",
         category: "Hunian Pribadi",
-        image: "/images/aqil-assets-final/Design-tangga-1-Aqil-Interior.webp",
+        image: "/images/aqil-assets-final/Railing-Design-Aqil-Interior.webp",
         location: "Bandung, Indonesia",
         year: "2024",
         client: "The Wijayas",
         size: "120 sqm",
         description: "Aqil WpInterior menghadirkan desain tangga kustom yang berfungsi sebagai elemen estetika utama dalam hunian. Kami menggabungkan material kayu berkualitas dengan struktur besi minimalis dan teknologi laser-cutting untuk menciptakan tangga yang kokoh sekaligus artistik.",
         scope: "Renovasi Ruang, Interior Styling",
-        challenge: "Mengharmonisasikan aspek keamanan struktural dengan desain yang terlihat ringan agar tidak membebani ruang. Selain itu, kami harus memastikan presisi pemasangan pencahayaan hidden LED pada setiap anak tangga agar tetap rapi tanpa merusak kekuatan struktur.",
-        solution: "Kami menggunakan plat besi laser-cut dengan motif geometris dan floral kustom untuk memberikan karakter unik pada railing tanpa mengurangi faktor keamanan. Sentuhan handrail kayu alami memberikan kesan hangat, sementara integrasi lampu pada anak tangga menjamin visibilitas maksimal di malam hari. Hasilnya adalah tangga yang modern, minimalis, dan menjadi titik fokus interior yang elegan.",
         gallery: [
-            "/images/aqil-assets-final/Design-tangga-2-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-tangga-1-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Tangga-Modern-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Tangga-Premium-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Railing-Design-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Railing-2-Design-Aqil-Interior.webp",
         ]
     },
     {
-        id: 5,
-        title: "Desain Plafon Eksklusif",
+        id: "Ceiling & Plavon Design",
+        title: "Ceiling & Plavon Design",
         category: "Hunian Pribadi",
         image: "/images/aqil-assets-final/Design-Plavon-Mewah-Aqil-Interior.webp",
         location: "Jakarta, Indonesia",
@@ -91,18 +83,17 @@ export const projects = [
         size: "72 sqm",
         description: "Aqil WpInterior menghadirkan desain plafon kustom yang dirancang untuk memberikan dimensi dan kemewahan pada setiap ruangan. Kami mengkombinasikan teknik drop ceiling dengan pola geometris belah ketupat yang presisi serta integrasi pencahayaan modern untuk menciptakan atmosfer yang megah dan berkelas.",
         scope: "Custom Furniture, Interior Styling ",
-        challenge: "Menghasilkan detail ornamen plafon yang rumit dengan tingkat presisi tinggi agar pola geometris terlihat simetris sempurna di seluruh area. Tantangan lainnya adalah menyelaraskan penempatan hidden LED dan lampu gantung kustom agar mampu mendistribusikan cahaya secara merata tanpa menciptakan bayangan yang mengganggu estetika.",
-        solution: "Kami menggunakan material berkualitas dengan pengerjaan finishing cat putih bersih untuk mempertegas garis-garis profil plafon. Struktur plafon dirancang bertingkat dengan sistem pencahayaan ganda: indirect lighting (LED strip) untuk suasana hangat dan lampu gantung artistik sebagai titik pusat perhatian. Hasilnya adalah desain plafon yang tidak hanya berfungsi sebagai penutup struktur, tetapi juga elemen dekoratif utama yang meningkatkan nilai estetika interior secara keseluruhan.",
         gallery: [
             "/images/aqil-assets-final/Design-plavon-2-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-Plavon-Premium-Aqil-Interior.webp",
-            "/images/aqil-assets-final/Design-Plavon-Mewah-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bevel+Bedroom-6-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bevel+Bedroom-4-Aqil-Interior.webp",
 
         ]
     },
     {
-        id: 6,
-        title: "Marmer Premium & Dinding Dekoratif",
+        id: "Marbel Premium & Dinding Dekoratif",
+        title: "Marbel Premium & Dinding Dekoratif",
         category: "Hunian Pribadi",
         image: "/images/aqil-assets-final/Marbel-Custom-3-Aqil-Interior.webp",
         location: "Bali, Indonesia",
@@ -111,12 +102,69 @@ export const projects = [
         size: "200 sqm",
         description: "Aqil WpInterior menghadirkan transformasi ruang eksklusif melalui perpaduan marmer premium dan panel kayu vertikal. Desain ini diaplikasikan pada backdrop kantor hingga backsplash dapur untuk menciptakan tekstur ruang yang mewah dan kaya.",
         scope: "Custome Furniture, Interior Styling",
-        challenge: "Menyelaraskan alur urat marmer (vein matching) agar tetap menyambung sempurna pada area pintu tersembunyi (hidden door) dan sambungan sudut, serta memastikan ketahanan material di area bersuhu tinggi.",
-        solution: "Kami melakukan pemetaan pola secara presisi sebelum pemotongan untuk hasil yang seamless. Penggunaan marmer 'Terracotta' ukuran besar (3m x 60cm) meminimalisir sambungan, memberikan kesan dinding yang utuh dan megah saat dipadukan dengan kehangatan aksen kayu gelap.",
         gallery: [
             "/images/aqil-assets-final/Marbel-Custom-2-Aqil-Interior.webp",
             "/images/aqil-assets-final/Design-Marbel-Premium-Aqil-Interior.webp",
             "/images/aqil-assets-final/Marbel-Custom-Aqil-Interior.webp",
         ]
     },
+    {
+        id: "Backdrop Kamar & Kaca Bevel",
+        title: "Backdrop Kamar & Kaca Bevel",
+        category: "Hunian Pribadi",
+        image: "/images/aqil-assets-final/Bevel+Bedroom-2-Aqil-Interior.webp",
+        location: "Bali, Indonesia",
+        year: "2024",
+        client: "Azure Resorts",
+        size: "200 sqm",
+        description: "Proyek ini mengusung konsep kemewahan ala hotel bintang lima dengan menghadirkan backdrop kamar kustom sebagai elemen desain utama. Kami mengombinasikan tekstur panel dinding yang lembut dengan aksen kaca bevel yang elegan untuk menciptakan ruang tidur yang megah, tenang, dan berkarakter. Penggunaan palet warna hangat dan material premium menjadikan area headboard ini bukan sekadar sandaran, melainkan sebuah pernyataan seni dalam interior hunian.",
+        scope: "Custome Furniture, Interior Styling",
+        gallery: [
+            "/images/aqil-assets-final/Bevel+Bedroom-6-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bevel+Bedroom-5-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bevel+Bedroom-4-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Bevel+Bedroom-3-Aqil-Interior.jpg",
+            "/images/aqil-assets-final/Bevel+Bedroom-2-Aqil-Interior.webp",
+        ]
+    },
+    {
+        id: "Backdrop TV & Kaca Bevel Living Room",
+        title: "Backdrop TV & Kaca Bevel Living Room",
+        category: "Hunian Pribadi",
+        image: "/images/aqil-assets-final/Living-room-2-Aqil-Interior.webp",
+        location: "Bali, Indonesia",
+        year: "2024",
+        client: "Azure Resorts",
+        size: "200 sqm",
+        description: "Proyek ini mengusung konsep Classic-Modern Elegance yang dirancang untuk menciptakan ruang keluarga dengan atmosfer prestisius dan hangat. Fokus utama transformasi ini terletak pada detail dinding menggunakan teknik moulding (wainscoting) berwarna putih bersih yang dipadukan dengan aplikasi kaca bevel berpola berlian (diamond pattern). Penggunaan furnitur bernuansa netral, lantai marmer, serta pencahayaan dari lampu kristal dan indirect LED memberikan kesan hunian yang sangat berkelas dan rapi.",
+        scope: "Custome Furniture, Interior Styling",
+        gallery: [
+            "/images/aqil-assets-final/Backdrop-TV-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Living-Room-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Living-room-2-Aqil-Interior.webp",
+            "/images/aqil-assets-final/Living-Room-3-Aqil-Interior.webp",
+
+        ]
+    },
+
+    {
+        id: "Partisi kaca & pembatas ruang",
+        title: "Partisi kaca & pembatas ruang",
+        category: "Hunian Pribadi",
+        image: "/images/aqil-assets-final/Partision-glass-2.webp",
+        location: "Bali, Indonesia",
+        year: "2024",
+        client: "Azure Resorts",
+        size: "200 sqm",
+        description: "Aqil WpInterior menghadirkan solusi pembatas ruangan menggunakan material kaca berkualitas tinggi dengan bingkai minimalis. Layanan ini dirancang untuk menciptakan pemisahan area yang jelas pada hunian maupun ruang kantor tanpa mengorbankan kesan luas dan akses pencahayaan alami.",
+        scope: "Custome Furniture, Interior Styling",
+        gallery: [
+            "/images/aqil-assets-final/Office-glass-partition.jpg",
+            "/images/aqil-assets-final/partision-glass.webp",
+            "/images/aqil-assets-final/Partision-glass-2.webp",
+            "/images/aqil-assets-final/Glass-Partision.jpg",
+
+        ]
+    }
+
 ];

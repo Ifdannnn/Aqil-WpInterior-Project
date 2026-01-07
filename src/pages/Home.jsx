@@ -164,7 +164,7 @@ const Home = () => {
                             </div>
                         </motion.div>
                     </div>
-                    {/* Tambahkan ini di dalam section Hero, setelah div "Content" */}
+
                     <div className="mt-16">
                         <motion.div
                             initial={{ opacity: 0 }}
@@ -363,7 +363,6 @@ const Home = () => {
                                             {project.category}
                                         </span>
                                         <h3 className="text-2xl font-bold text-light mb-1">{project.title}</h3>
-                                        <p className="text-gray/60 text-sm font-light">{project.location}</p>
                                     </div>
                                 </Link>
                             ))}

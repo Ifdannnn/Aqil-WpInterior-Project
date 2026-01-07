@@ -78,7 +78,7 @@ const Navbar = () => {
                         {link.name}
                     </Link>
                 ))}
-                <Button to="/contact" variant="primary" onClick={() => setIsOpen(false)}>
+                <Button to={siteConfig.socials.Whatsapp} variant="primary" onClick={() => setIsOpen(false)}>
                     Konsultasi Gratis
                 </Button>
             </div>

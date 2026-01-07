@@ -11,7 +11,7 @@ const About = () => {
     return (
         <>
             <Helmet>
-                <title>About Us | Aqil WpInterior</title>
+                <title>Tentang Kami | Aqil WpInterior</title>
             </Helmet>
 
             <ScrollReveal animation="fade-in">

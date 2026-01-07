@@ -12,7 +12,7 @@ const Button = ({
     const baseStyles = "inline-flex items-center justify-center px-6 py-3 rounded-none transition-all duration-300 font-medium text-sm tracking-wide uppercase";
 
     const variants = {
-        primary: "bg-primary text-white hover:bg-dark border border-transparent",
+        primary: "bg-primary text-white hover:bg-secondary border border-transparent",
         secondary: "bg-transparent text-primary border border-primary hover:bg-primary hover:text-white",
         ghost: "bg-transparent text-primary hover:text-dark",
         white: "bg-white text-primary hover:bg-gray-100",

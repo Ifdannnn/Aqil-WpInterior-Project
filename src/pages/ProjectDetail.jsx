@@ -8,7 +8,7 @@ import ScrollReveal from '../components/common/ScrollReveal';
 
 const ProjectDetail = () => {
     const { id } = useParams();
-    const project = projects.find(p => p.id === parseInt(id));
+    const project = projects.find(p => p.id === (id));
 
     useEffect(() => {
         window.scrollTo(0, 0);
@@ -89,13 +89,12 @@ const ProjectDetail = () => {
                     className="absolute inset-0 flex flex-col justify-center items-center text-center p-4"
                     animation="fade-in"
                 >
-                    <span className="text-white/80 uppercase tracking-[0.2em] mb-4 text-sm font-medium border border-white/30 px-4 py-1 rounded-full">
+                    <span className="text-white/80 uppercase tracking-[0.2em] mb-8 text-sm font-medium border border-white/30 px-4 py-1 rounded-full">
                         {project.category}
                     </span>
                     <h1 className="text-4xl md:text-6xl font-light text-white mb-4 max-w-4xl">
                         {project.title}
                     </h1>
-                    <p className="text-lg text-white/90">{project.location}</p>
                 </ScrollReveal>
             </div>
 

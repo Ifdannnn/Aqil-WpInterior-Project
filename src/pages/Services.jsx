@@ -51,28 +51,28 @@ const Services = () => {
                         <div className="grid grid-cols-1 gap-12">
                             {[
                                 {
-                                    image: "../images/aqil-assets-final/Design-bedroom-3-Aqil-Interior.webp",
+                                    image: "../images/aqil-assets-final/Design-Ruang-Keluarga-Aqil-Interior.webp",
                                     title: "Interior Design",
                                     desc: "Layanan desain interior menyeluruh mulai dari pengembangan konsep, perencanaan ruang, pemilihan material, hingga tahap realisasi.",
-                                    features: ["Perencanaan tata ruang", "Pemilihan warna & material", "Pencahayaan & furnitur", "Visualisasi desain"]
+                                    features: ["Kitchen Set Custom", "Interior Apartemen", "Bedroom Set", "Living Room Interior", "Backdrop TV & Backdrop Kamar", "Walk-in Closet & Wardrobe"]
                                 },
                                 {
-                                    image: "../images/aqil-assets-final/Design-Bedroom-4-Aqil-Interior.webp",
+                                    image: "../images/aqil-assets-final/Design-Kitchen-Set-Modern-Aqil-Interior.webp",
                                     title: "Custom Furniture",
-                                    desc: "Furnitur custom yang dirancang dan dibuat khusus agar selaras dengan karakter ruang dan kebutuhan fungsional Anda.",
-                                    features: ["Kitchen Set Custom", "Kitchen Set Custom", "Backdrop TV & Feature Wall", "Custome Furniture Apartemen"]
+                                    desc: "Kami menyediakan layanan pembuatan furnitur dan detail interior custom untuk meningkatkan fungsi sekaligus karakter visual ruangan. Setiap detail dikerjakan secara presisi untuk hasil yang menyatu dengan desain keseluruhan.",
+                                    features: ["Wardrobe & Lemari Custom", "Backdrop Dekoratif", "Tangga dan Railing Interior", "Moulding Dinding"]
                                 },
                                 {
-                                    image: "../images/aqil-assets-final/Design-Kitchen-Set-Premium-Aqil-Interior.webp",
-                                    title: "Renovasi Interior",
-                                    desc: "Renovasi total atau renovasi sebagian untuk memperbaiki, memperindah, dan meningkatkan kualitas ruang Anda.",
-                                    features: ["Renovasi Hunian Pribadi", "Renovasi Area Fungsional", "Finishing Interior & Material", "Plavon & Ceiling Desain"]
+                                    image: "../images/aqil-assets-final/Living-room-2-Aqil-Interior.webp",
+                                    title: "Kaca dan Partisi Interior",
+                                    desc: "Kami menyediakan solusi kaca dan partisi interior untuk menciptakan pembagian ruang yang modern, elegan, dan fungsional.",
+                                    features: ["Partisi Kaca Ruangan", "Kaca Bevel", "Kaca Dekoratif Interior", "Kaca untuk Kantor dan Ruang Komersial"]
                                 },
                                 {
-                                    image: "../images/aqil-assets-final/Design-Lobby-Premium-Aqil-Interior.webp",
-                                    title: "Proyek Komersial",
-                                    desc: "Solusi interior untuk kantor, retail, hotel dan proyek komersial lainnya yang memperkuat identitas brand dan pengalaman pengguna.",
-                                    features: ["Interior Kantor", "Retail Interior", "Cafe & Hotel Interior", "Kaca Interior & Partisi Ruang"]
+                                    image: "../images/aqil-assets-final/Bevel+Bedroom-6-Aqil-Interior.webp",
+                                    title: "Ceiling & Flooring Solution",
+                                    desc: "Detail plafon dan lantai berperan besar dalam menciptakan suasana ruang yang nyaman dan berkelas. Kami menangani pengerjaan plafon dan flooring dengan material berkualitas dan hasil yang rapi.",
+                                    features: ["Plavon Gypsum", "Plavon PVC", "Vinyl Flooring", "Finishing Lantai Interior"]
                                 }
                             ].map((service, idx) => (
                                 <div key={idx} className="flex flex-col md:flex-row gap-8 md:gap-16 border-b border-gray-100 pb-16 last:border-0 last:pb-0">

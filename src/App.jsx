@@ -5,7 +5,6 @@ import About from './pages/About';
 import Services from './pages/Services';
 import Portfolio from './pages/Portfolio';
 import ProjectDetail from './pages/ProjectDetail';
-import Contact from './pages/Contact';
 
 function App() {
   return (
@@ -17,7 +16,6 @@ function App() {
           <Route path="/services" element={<Services />} />
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/portfolio/:id" element={<ProjectDetail />} />
-          <Route path="/contact" element={<Contact />} />
         </Routes>
       </Layout>
     </Router>
